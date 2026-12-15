@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wound segmentation using deep learning and U-Net architecture.">
+  <title>WoundLab | AI Wound Segmentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <a href="#home" class="logo">WOUND<span>LAB.</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+
+    <nav id="nav">
+      <a href="#overview">Overview</a>
+      <a href="#technology">Technology</a>
+      <a href="#methodology">Methodology</a>
+      <a href="#evaluation">Evaluation</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">ARTIFICIAL INTELLIGENCE · MEDICAL IMAGE ANALYSIS</p>
+        <h1>Understanding wounds through <span>Artificial Intelligence.</span></h1>
+        <p class="hero-description">
+          An educational research project exploring automated wound
+          segmentation using deep learning and the U-Net architecture.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#overview" class="btn primary">Explore Project ↗</a>
+          <a href="#methodology" class="btn secondary">View Methodology</a>
+        </div>
+
+        <div class="hero-note">
+          <span class="pulse"></span>
+          Deep Learning · Image Processing · Semantic Segmentation
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="art-circle circle-one"></div>
+        <div class="art-circle circle-two"></div>
+        <div class="art-card">
+          <div class="scan-label">AI SEGMENTATION CONCEPT</div>
+          <div class="scan-image">
+            <div class="scan-grid"></div>
+            <div class="scan-shape"></div>
+            <div class="scan-outline"></div>
+          </div>
+          <div class="scan-footer">
+            <span>Image Analysis</span>
+            <span class="status">Concept Demo</span>
+          </div>
+        </div>
+        <div class="floating-tag tag-one">U-Net Architecture</div>
+        <div class="floating-tag tag-two">Image Segmentation</div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="section" id="overview">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / PROJECT OVERVIEW</p>
+        <h2>What is wound segmentation?</h2>
+        <p>
+          Wound segmentation is the process of identifying and separating
+          wound regions from the surrounding skin in an image.
+        </p>
+      </div>
+
+      <div class="overview-grid">
+        <article class="info-card reveal">
+          <div class="card-icon">◎</div>
+          <h3>Problem</h3>
+          <p>
+            Manual image assessment can be time-consuming and may vary
+            between observers.
+          </p>
+        </article>
+
+        <article class="info-card reveal">
+          <div class="card-icon">✳</div>
+          <h3>Proposed Approach</h3>
+          <p>
+            Use deep learning to learn image features and identify
+            wound regions through semantic segmentation.
+          </p>
+        </article>
+
+        <article class="info-card reveal">
+          <div class="card-icon">⌁</div>
+          <h3>Objective</h3>
+          <p>
+            Explore an automated image segmentation workflow using
+            a convolutional neural network.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section tinted" id="technology">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / TECHNOLOGY</p>
+        <h2>How does the system work?</h2>
+        <p>A simplified view of the image segmentation pipeline.</p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card reveal">
+          <span class="step-number">01</span>
+          <div class="process-icon">▧</div>
+          <h3>Input Image</h3>
+          <p>A wound image is provided as input to the system.</p>
+        </article>
+
+        <div class="process-arrow">→</div>
+
+        <article class="process-card reveal">
+          <span class="step-number">02</span>
+          <div class="process-icon">◈</div>
+          <h3>Feature Learning</h3>
+          <p>The neural network learns relevant patterns and image features.</p>
+        </article>
+
+        <div class="process-arrow">→</div>
+
+        <article class="process-card reveal">
+          <span class="step-number">03</span>
+          <div class="process-icon">▦</div>
+          <h3>Segmentation Mask</h3>
+          <p>The model produces a pixel-level prediction mask.</p>
+        </article>
+      </div>
+
+      <div class="architecture reveal">
+        <div>
+          <p class="eyebrow">CORE MODEL</p>
+          <h3>U-Net Architecture</h3>
+          <p>
+            U-Net is a convolutional neural network architecture designed
+            for image segmentation. It has an encoder, a decoder and
+            skip connections.
+          </p>
+          <a href="#methodology" class="text-link">Explore the methodology →</a>
+        </div>
+
+        <div class="unet-visual" aria-label="Simplified U-Net architecture diagram">
+          <div class="unet-level">
+            <div class="unet-block">Input</div>
+            <div class="unet-block">Encoder</div>
+            <div class="unet-block bottleneck">Bottleneck</div>
+            <div class="unet-block">Decoder</div>
+            <div class="unet-block">Output</div>
+          </div>
+          <div class="unet-caption">Simplified conceptual flow</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHODOLOGY -->
+    <section class="section" id="methodology">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / RESEARCH METHODOLOGY</p>
+        <h2>From dataset to prediction.</h2>
+        <p>The major stages involved in developing a segmentation model.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-dot">01</span>
+          <div>
+            <h3>Dataset Collection</h3>
+            <p>
+              Collect suitable wound images and corresponding
+              ground-truth segmentation masks from an authorized dataset.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot">02</span>
+          <div>
+            <h3>Image Preprocessing</h3>
+            <p>
+              Prepare images by resizing, normalizing pixel values
+              and ensuring that masks match their images.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot">03</span>
+          <div>
+            <h3>Model Development</h3>
+            <p>
+              Develop a U-Net model with convolutional layers,
+              an encoder, a decoder and skip connections.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot">04</span>
+          <div>
+            <h3>Model Training</h3>
+            <p>
+              Train the model using input images and their
+              corresponding segmentation masks.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot">05</span>
+          <div>
+            <h3>Prediction and Evaluation</h3>
+            <p>
+              Generate predicted masks and compare them with
+              ground-truth masks using evaluation metrics.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRAINING DEMO -->
+    <section class="section tinted">
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 / INTERACTIVE LEARNING</p>
+        <h2>Explore a training simulation.</h2>
+        <p>
+          This animation illustrates how training progress might be displayed.
+          It does not represent actual model results.
+        </p>
+      </div>
+
+      <div class="training-panel reveal">
+        <div class="training-top">
+          <div>
+            <span class="small-label">MODEL TRAINING</span>
+            <h3>U-Net Learning Process</h3>
+          </div>
+          <span class="demo-badge">ILLUSTRATIVE DEMO</span>
+        </div>
+
+        <div class="training-stats">
+          <div>
+            <span>Epoch</span>
+            <strong id="epoch">0 / 50</strong>
+          </div>
+          <div>
+            <span>Illustrative loss</span>
+            <strong id="loss">—</strong>
+          </div>
+          <div>
+            <span>Progress</span>
+            <strong id="progressText">0%</strong>
+          </div>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="training-actions">
+          <button class="btn primary" id="startTraining">Start Simulation</button>
+          <button class="btn secondary" id="resetTraining">Reset</button>
+        </div>
+
+        <p class="simulation-note" id="trainingMessage">
+          Press Start Simulation to see the illustrative progress.
+        </p>
+      </div>
+    </section>
+
+    <!-- EVALUATION -->
+    <section class="section" id="evaluation">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 / MODEL EVALUATION</p>
+        <h2>How is segmentation evaluated?</h2>
+        <p>
+          Evaluation metrics help compare predicted masks with
+          ground-truth masks.
+        </p>
+      </div>
+
+      <div class="metrics-grid">
+        <article class="metric-card reveal">
+          <span class="metric-symbol">D</span>
+          <h3>Dice Coefficient</h3>
+          <p>Measures overlap between predicted and ground-truth regions.</p>
+          <div class="formula">2 × |A ∩ B| / (|A| + |B|)</div>
+        </article>
+
+        <article class="metric-card reveal">
+          <span class="metric-symbol">I</span>
+          <h3>Intersection over Union</h3>
+          <p>Measures the intersection relative to the union of two masks.</p>
+          <div class="formula">|A ∩ B| / |A ∪ B|</div>
+        </article>
+
+        <article class="metric-card reveal">
+          <span class="metric-symbol">P</span>
+          <h3>Precision</h3>
+          <p>Measures the proportion of predicted positive pixels that are correct.</p>
+          <div class="formula">TP / (TP + FP)</div>
+        </article>
+
+        <article class="metric-card reveal">
+          <span class="metric-symbol">R</span>
+          <h3>Recall</h3>
+          <p>Measures the proportion of actual positive pixels correctly identified.</p>
+          <div class="formula">TP / (TP + FN)</div>
+        </article>
+      </div>
+
+      <p class="metric-note">
+        A and B represent the two masks. TP, FP and FN represent
+        true positives, false positives and false negatives.
+      </p>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="section tinted">
+      <div class="section-heading reveal">
+        <p class="eyebrow">06 / TOOLS AND TECHNOLOGIES</p>
+        <h2>Technology stack.</h2>
+      </div>
+
+      <div class="tech-grid">
+        <div class="tech-item reveal"><span>🐍</span><strong>Python</strong><small>Programming language</small></div>
+        <div class="tech-item reveal"><span>🧠</span><strong>TensorFlow / Keras</strong><small>Deep learning</small></div>
+        <div class="tech-item reveal"><span>▧</span><strong>OpenCV</strong><small>Image processing</small></div>
+        <div class="tech-item reveal"><span>☁</span><strong>Google Colab</strong><small>Notebook environment</small></div>
+        <div class="tech-item reveal"><span>📊</span><strong>NumPy</strong><small>Numerical computing</small></div>
+        <div class="tech-item reveal"><span>📈</span><strong>Matplotlib</strong><small>Visualization</small></div>
+      </div>
+    </section>
+
+    <!-- LIMITATIONS -->
+    <section class="section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">07 / RESPONSIBLE RESEARCH</p>
+        <h2>Limitations and considerations.</h2>
+      </div>
+
+      <div class="limitations reveal">
+        <div>
+          <h3>Dataset quality</h3>
+          <p>Image quality, labeling accuracy and dataset diversity can affect model performance.</p>
+        </div>
+        <div>
+          <h3>Generalization</h3>
+          <p>A model trained on one dataset may not perform equally well on different images or settings.</p>
+        </div>
+        <div>
+          <h3>Human oversight</h3>
+          <p>Research predictions should be evaluated carefully and should not replace professional medical assessment.</p>
+        </div>
+        <div>
+          <h3>Privacy</h3>
+          <p>Medical images must be handled responsibly, with appropriate permission and privacy protection.</p>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <strong>Research disclaimer</strong>
+        <p>
+          This website is an educational project demonstration.
+          It is not a medical device, diagnostic system or treatment tool.
+          The training animation and abstract illustration are not actual
+          clinical results.
+        </p>
+      </div>
+    </section>
+
+    <!-- REFERENCES -->
+    <section class="section tinted">
+      <div class="section-heading reveal">
+        <p class="eyebrow">08 / LEARNING RESOURCES</p>
+        <h2>References and further reading.</h2>
+      </div>
+
+      <div class="references reveal">
+        <a href="https://arxiv.org/abs/1505.04597" target="_blank" rel="noopener">
+          <span>01</span>
+          <div><strong>U-Net: Convolutional Networks for Biomedical Image Segmentation</strong><small>Original U-Net research paper</small></div>
+          <b>↗</b>
+        </a>
+        <a href="https://www.tensorflow.org/tutorials/images/segmentation" target="_blank" rel="noopener">
+          <span>02</span>
+          <div><strong>TensorFlow Image Segmentation</strong><small>Official tutorial</small></div>
+          <b>↗</b>
+        </a>
+        <a href="https://opencv.org/" target="_blank" rel="noopener">
+          <span>03</span>
+          <div><strong>OpenCV</strong><small>Image processing library</small></div>
+          <b>↗</b>
+        </a>
+        <a href="https://colab.research.google.com/" target="_blank" rel="noopener">
+          <span>04</span>
+          <div><strong>Google Colab</strong><small>Python notebook environment</small></div>
+          <b>↗</b>
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <a href="#home" class="logo">WOUND<span>LAB.</span></a>
+      <p>Exploring AI for medical image segmentation.</p>
+      <p class="copyright">Educational Research Project · 2026</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
